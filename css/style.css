@@ -1,0 +1,140 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* MAIN HEADING */
+h1 {
+    text-align: center;
+    background-color: #17365d;
+    color: white;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    letter-spacing: 2px;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #3498db;
+    margin: 20px 0;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background-color: #17365d;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #3498db;
+    border-radius: 5px;
+}
+
+/* HEADINGS */
+h2 {
+    color: #17365d;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* PARAGRAPHS */
+p {
+    margin-bottom: 12px;
+    
+}
+
+/* LISTS */
+ul{
+    background-color: white;
+    padding: 20px 40px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PROFILE IMAGE */
+img {
+    display: block;
+    margin: 30px auto 10px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #3498db;
+}
+
+/* HOME PAGE PROFILE */
+body > h2,
+body > p {
+    text-align: center;
+}
+
+/* LINKS */
+a {
+    color: #2980b9;
+}
+
+nav a {
+    color: white;
+}
+
+/* CONTACT PAGE LINKS */
+p a {
+    color: #2980b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    img {
+        width: 160px;
+        height: 160px;
+    }
+}
