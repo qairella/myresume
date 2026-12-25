@@ -860,3 +860,122 @@ body:has(.legend.group:hover) .campus-table td.group {
     filter: brightness(0.94);
     transition: all 0.3s ease;
 }
+
+
+/* CONTACT PAGE DESIGN */
+
+.contact-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-intro {
+    text-align: center;
+    color: #64748b;
+    margin: 10px 0 35px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: #f8fbff;
+    border: 2px solid #dceafa;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(23,54,93,0.15);
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dceafa;
+    color: #17365d;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.contact-card h3 {
+    color: #17365d;
+    margin-bottom: 8px;
+}
+
+.contact-card p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.contact-card a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 9px 18px;
+    background: #17365d;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-card a:hover {
+    background: #3498db;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+
+/* CONTACT INTRO BANNER */
+
+.contact-banner {
+    background: linear-gradient(135deg, #eef4fb, #dce8f5);
+    padding: 18px 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 20px 0 30px;
+    border-left: 4px solid #3498db;
+}
+
+.contact-banner h3 {
+    color: #17365d;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.contact-banner p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+
