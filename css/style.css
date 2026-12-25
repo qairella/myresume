@@ -979,3 +979,165 @@ body:has(.legend.group:hover) .campus-table td.group {
 }
 
 
+/* SKILLS PAGE REDESIGN */
+
+.skills-section {
+    width: 95%;
+    margin: 35px auto;
+}
+
+.skills-intro {
+    text-align: center;
+    color: #64748b;
+    margin: 10px auto 30px;
+    max-width: 650px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    margin: 25px auto;
+}
+
+.skills-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.skills-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(23,54,93,0.15);
+}
+
+.skills-heading {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #dceafa;
+}
+
+.skills-heading h2 {
+    margin: 0;
+}
+
+.skills-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* TECHNICAL SKILLS */
+
+.skill-list {
+    display: grid;
+    gap: 12px;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    background: #eef4fb;
+    border-radius: 8px;
+    color: #17365d;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.skill-item:hover {
+    background: #dceafa;
+    transform: translateX(5px);
+}
+
+.skill-tag {
+    font-size: 11px;
+    font-weight: normal;
+    color: #64748b;
+    background: white;
+    padding: 5px 9px;
+    border-radius: 20px;
+}
+
+/* TRANSFERABLE SKILLS */
+
+.transferable-list {
+    display: grid;
+    gap: 13px;
+}
+
+.transferable-item {
+    padding: 14px;
+    background: #eef4fb;
+    border-left: 4px solid #3498db;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.transferable-item:hover {
+    background: #dceafa;
+    transform: translateX(5px);
+}
+
+.transferable-item h3 {
+    color: #17365d;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.transferable-item p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* LEARNING SECTION */
+
+.learning-box {
+    background: linear-gradient(135deg, #17365d, #2563a6);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 35px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(23,54,93,0.15);
+}
+
+.learning-box h2 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.learning-box p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .skill-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
