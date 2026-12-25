@@ -1,4 +1,3 @@
-
 /* GENERAL STYLING */
 * {
     margin: 0;
@@ -501,5 +500,363 @@ footer p {
     }
 }
 
+/* TIMETABLE CATEGORY COLORS */
+
+/* LECTURE */
+.lecture {
+    background-color: #dceafa !important;
+    color: #17365d !important;
+}
+
+/* LABORATORY */
+.lab {
+    background-color: #d9f0e3 !important;
+    color: #236344 !important;
+}
+
+/* SELF STUDY */
+.study {
+    background-color: #fff0d9 !important;
+    color: #89551b !important;
+}
+
+/* PERSONAL TIME */
+.personal {
+    background-color: #edf0f5 !important;
+    color: #344051 !important;
+}
+
+/* GROUP ACTIVITY */
+.group {
+    background-color: #eee5fa !important;
+    color: #68429a !important;
+}
+
+.timetable-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.legend {
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
 
 
+.campus-table td {
+    line-height: 1.7;
+    vertical-align: middle;
+}
+
+.campus-table tbody tr:hover {
+    background-color: #dceafa;
+}
+
+/* TABLE CELL HOVER EFFECT */
+
+.campus-table td {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.campus-table td:hover {
+    transform: scale(1.08);
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+/* LECTURE */
+.campus-table td.lecture:hover {
+    border-color: #2563a6;
+}
+
+/* LABORATORY */
+.campus-table td.lab:hover {
+    border-color: #39845b;
+}
+
+/* SELF-STUDY */
+.campus-table td.study:hover {
+    border-color: #c18432;
+}
+
+/* PERSONAL TIME */
+.campus-table td.personal:hover {
+    border-color: #64748b;
+}
+
+/* GROUP ACTIVITY */
+.campus-table td.group:hover {
+    border-color: #8055b5;
+}
+
+/* INTERACTIVE TIMETABLE LEGEND */
+
+.legend {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* LEGEND HOVER */
+.legend:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    filter: brightness(0.92);
+}
+
+/* TWO-WAY TIMETABLE INTERACTION */
+
+/* TABLE CELL HOVER → MATCHING LEGEND */
+body:has(.campus-table td.lecture:hover) .legend.lecture,
+body:has(.campus-table td.lab:hover) .legend.lab,
+body:has(.campus-table td.study:hover) .legend.study,
+body:has(.campus-table td.personal:hover) .legend.personal,
+body:has(.campus-table td.group:hover) .legend.group {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+    filter: brightness(0.88);
+}
+
+/* LEGEND HOVER → MATCHING TABLE CELLS */
+body:has(.legend.lecture:hover) .campus-table td.lecture,
+body:has(.legend.lab:hover) .campus-table td.lab,
+body:has(.legend.study:hover) .campus-table td.study,
+body:has(.legend.personal:hover) .campus-table td.personal,
+body:has(.legend.group:hover) .campus-table td.group {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    filter: brightness(0.88);
+}
+
+
+/* CAMPUS ACTIVITIES - CARD DESIGN */
+
+.activities-intro {
+    text-align: center;
+    color: #64748b;
+    margin: 10px 0 25px;
+}
+
+.activity-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+
+.activity-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+
+.activity-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(23,54,93,0.18);
+    border-color: #3498db;
+}
+
+.activity-image {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #eef4fb;
+    margin-bottom: 12px;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 2px solid #dceafa;
+    margin: 0;
+    box-shadow: none;
+}
+
+.activity-content {
+    flex: 1;
+}
+
+.activity-content h3 {
+    color: #17365d;
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.activity-content p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.activity-date {
+    color: #64748b;
+    font-size: 12px !important;
+}
+
+.activity-category {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* OUTDOOR / RECREATION */
+.outdoor {
+    background: #dceafa;
+    color: #17365d;
+}
+
+/* VOLUNTEER CLUB */
+.volunteer {
+    background: #d9f0e3;
+    color: #236344;
+}
+
+/* EDUCATIONAL WEBINAR */
+.webinar {
+    background: #eee5fa;
+    color: #68429a;
+}
+ /*EVENT MANAGEMENT*/
+.event {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .activity-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .activity-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .activity-image {
+        width: 100%;
+    }
+
+    .activity-image img {
+        width: 100%;
+        height: 180px;
+    }
+}
+
+/* CERTIFICATE HOVER ZOOM EFFECT */
+
+.certificate-card {
+    position: relative;
+    overflow: visible;
+}
+
+.certificate-card img {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+    cursor: zoom-in;
+}
+
+.certificate-card img:hover {
+    transform: scale(2.0);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.95);
+}
+
+.certificate-card h3 {
+    text-align: center;
+    font-size: 16px;
+    margin: 12px 0 8px;
+    color: #17365d;
+}
+
+.certificate-card p {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.certificate-card img {
+    width: 75%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0px auto;
+    border-radius: 5px !important;
+    border: 3px solid #3496db;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+/* CAMPUS ACTIVITIES TABLE ROW HOVER */
+
+.activities-section .campus-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+/* CAMPUS ACTIVITIES CATEGORY HOVER EFFECT */
+
+.activities-section .campus-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+/* OUTDOOR - BLUE */
+.row-outdoor:hover {
+    outline: 3px solid #3498db;
+    outline-offset: -2px;
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* WEBINAR - PURPLE */
+.row-webinar:hover {
+    outline: 3px solid #9b59b6;
+    outline-offset: -2px;
+    box-shadow: 0 4px 12px rgba(155, 89, 182, 0.3);
+}
+
+/* EVENT - ORANGE */
+.row-event:hover {
+    outline: 5px solid #e67e22;
+    outline-offset: -2px;
+    box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+}
+
+/* VOLUNTEER - GREEN */
+.row-volunteer:hover {
+    outline: 3px solid #27ae60;
+    outline-offset: -2px;
+    box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+/* HIGHLIGHT ALL CELLS IN THE ROW */
+.activities-section .campus-table tbody tr:hover td {
+    filter: brightness(0.94);
+    transition: all 0.3s ease;
+}

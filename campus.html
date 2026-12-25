@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="icon/logo.jpg">
     <title>Campus</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -50,117 +51,230 @@
             <tbody>
                 <tr>
                     <th scope="row">Monday</th>
-                    <td rowspan="5">Free Time</td>
-                    <td colspan="2">Independent Study </td>
-                    <td>Revision</td>
-                    <td colspan="2">IAS1123<br>Programming Methodology</td>
-                    <td rowspan="2">Lunch</td>
-                    <td rowspan="2">Study Circle</td>
-                    <td rowspan="2">Free Time</td>
-                    <td colspan="2">Independent Study </td>
-                    <td rowspan="5">Free Time</td>
+                    <td class="personal" rowspan="5">Free Time</td>
+                    <td class="study" colspan="2">Independent Study </td>
+                    <td class="study">Revision</td>
+                    <td class="lecture" colspan="2">IAS1123<br>Programming Methodology</td>
+                    <td class="personal" rowspan="2">Lunch</td>
+                    <td class="group" rowspan="2">Study Circle</td>
+                    <td class="personal" rowspan="2">Free Time</td>
+                    <td class="study" colspan="2">Independent Study </td>
+                    <td class="personal" rowspan="5">Free Time</td>
                 </tr>
 
                 <tr>
                     <th scope="row">Tuesday</th>
-                    <td colspan="2">Revision</td>      
-                    <td colspan="2">FMS1113<br>Mathematics</td>  
-                    <td>Free Time</td>
-                    <td colspan="2">MPU3152<br>Falsafah dan Isu Semasa</td>
+                    <td class="study" colspan="2">Revision</td>      
+                    <td class="lecture" colspan="2">FMS1113<br>Mathematics</td>  
+                    <td class="personal">Free Time</td>
+                    <td class="lecture" colspan="2">MPU3152<br>Falsafah dan Isu Semasa</td>
                 </tr>
 
                 <tr>
                     <th scope="row">Wednesday</th>
-                    <td colspan="2">IAS1233<br>Operating System</td>
-                    <td colspan="2">FMS1113<br>Mathematics</td>
-                    <td colspan="2">IAS1123<br>Programming Methodology</td>
-                    <td colspan="2">IAS1113<br>Web Design Lab</td>
-                    <td colspan="2">IAS1113<br>Web Design Lab</td>
+                    <td class="lecture" colspan="2">IAS1233<br>Operating System</td>
+                    <td class="lecture" colspan="2">FMS1113<br>Mathematics</td>
+                    <td class="lab" colspan="2">IAS1123<br>Programming Methodology</td>
+                    <td class="lab" colspan="2">IAS1113<br>Web Design Lab</td>
+                    <td class="lecture" colspan="2">IAS1113<br>Web Design Lab</td>
                 </tr>
 
                 <tr>
                     <th scope="row">Thursday</th>
-                    <td colspan="3">Independent Study </td>
-                    <td>Revision</td>
-                    <td colspan="2">IAS1233<br>Operating System</td>   
-                    <td colspan="2">ICS1113<br>Computer Sciences</td>
-                    <td colspan="2">UCS1132<br>Big Data Analytics</td>
+                    <td class="study" colspan="3">Independent Study </td>
+                    <td class="study">Revision</td>
+                    <td class="lecture" colspan="2">IAS1233<br>Operating System</td>   
+                    <td class="lecture" colspan="2">ICS1113<br>Computer Sciences</td>
+                    <td class="lecture" colspan="2">UCS1132<br>Big Data Analytics</td>
                 </tr>
 
                 <tr>
                     <th scope="row">Friday</th>
-                    <td colspan="4">Independent Study </td>     
-                    <td colspan="2">Free Time</td>
-                    <td>ICS1113<br>Computer Sciences</td>
-                    <td>Free Time</td>
-                    <td colspan="2">Assignment Discussion</td>
+                    <td class="study" colspan="4">Independent Study </td>     
+                    <td class="personal" colspan="2">Free Time</td>
+                    <td class="lecture">ICS1113<br>Computer Sciences</td>
+                    <td class="personal">Free Time</td>
+                    <td class="group" colspan="2">Assignment Discussion</td>
                 </tr>
             </tbody>
           </table>
         </div>
+    <div class="timetable-legend">
+        <span class="legend lecture">Lecture</span>
+        <span class="legend lab">Laboratory</span>
+        <span class="legend study">Self-study</span>
+        <span class="legend personal">Personal Time</span>
+        <span class="legend group">Group Activity</span>
+    </div>
     </section>
 
         
-<section>
+
+<section class="activities-section">
     <h2>Campus Activities</h2>
+    <p class="activities-intro">
+        A collection of my university activities,
+        learning experiences and participation.
+    </p>
 
-    <div class="table-wrap">
-        <table class="campus-table">
+    
+<div class="table-wrap">
+    <table class="campus-table">
+        <caption>My Campus Activities Record</caption>
 
-            <caption>My Campus Activity Record</caption>
+        <thead>
+            <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Activity</th>
+                <th scope="col">Category</th>
+                <th scope="col">Role</th>
+                <th scope="col">Learning Outcome</th>
+            </tr>
+        </thead>
 
-            <thead>
-                <tr>
-                    <th scope="col">Date</th>
-                    <th scope="col">Activity</th>
-                    <th scope="col">Category</th>
-                    <th scope="col">Role / Learning Outcome</th>
-                </tr>
-            </thead>
+        <tbody>
+            <tr class="row-outdoor"> <!-- guna class sbb berkait css utk timbul warna  -->
+                <td>10 February 2026</td>
+                <td>Brisk Walk Menuju Ramadan</td>
+                <td>Outdoor / Recreation</td>
+                <td>Participant</td>
+                <td>Learned about physical fitness and healthy lifestyle.</td>
+            </tr>
 
-            <tbody>
-                <tr>
-                    <td>10 October 2026</td>
-                    <td>Gemini in Education AI Webinar</td>
-                    <td>Educational Webinar</td>
-                    <td>
-                        Participant; gained knowledge about
-                        the use of AI in education.
-                    </td>
-                </tr>
+            <tr class="row-webinar">
+                <td>10 October 2026</td>
+                <td>Gemini in Education AI Webinar</td>
+                <td>Educational Webinar</td>
+                <td>Participant</td>
+                <td>Gained knowledge about AI in education.</td>
+            </tr>
 
-                <tr>
-                    <td>18 September 2025</td>
-                    <td>AI x Semiconductor Program</td>
-                    <td>Educational Program</td>
-                    <td>
-                        Participant; learned about AI
-                        and semiconductor technology.
-                    </td>
-                </tr>
+            <tr class="row-event">
+                <td>12 October 2026</td>
+                <td>Podcast Santai Memandai</td>
+                <td>Event Management</td>
+                <td>Technical Team</td>
+                <td>Improved technical skills and teamwork.</td>
+            </tr>
 
-                <tr>
-                    <td>10 February 2026</td>
-                    <td>Brisk Walk Menuju Ramadan 2026</td>
-                    <td>Outdoor / Recreation</td>
-                    <td>
-                        Participant; learned the importance
-                        of physical fitness and a healthy lifestyle.
-                    </td>
-                </tr>
-            </tbody>
-        </table>
+            <tr class="row-volunteer">
+                <td>22 December 2026</td>
+                <td>DE Volunteer</td>
+                <td>Extracurricular / Volunteer Club</td>
+                <td>New Member</td>
+                <td>Interested in community service.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+    <div class="activity-container">
+
+        <!-- Activity 1 -->
+        <div class="activity-card">
+            <div class="certificate-card">
+                <img src="images/briskwalk.png"
+                     alt="Brisk Walk Menuju Ramadan">
+            </div>
+
+            <div class="activity-content">
+                <span class="activity-category outdoor">
+                    Outdoor / Recreation
+                </span>
+
+                <h3>Brisk Walk Menuju Ramadan 2026</h3>
+
+                <p class="activity-date">
+                    10 February 2026
+                </p>
+
+                <p>
+                    Participant; learned the importance
+                    of physical fitness and a healthy lifestyle.
+                </p>
+            </div>
+        </div>
+
+        <!-- Activity 2 -->
+        <div class="activity-card">
+            <div class="certificate-card">
+                <img src="images/sijil webinar ai.jpg"
+                    alt="Gemini in Education AI Webinar">
+            </div>
+
+            <div class="activity-content">
+                <span class="activity-category webinar">
+                    Educational Webinar
+                </span>
+
+                <h3>Gemini in Education AI Webinar</h3>
+
+                <p class="activity-date">
+                    10 October 2026
+                </p>
+
+                <p>
+                    Participant; gained knowledge about
+                    the use of AI in education.
+                </p>
+            </div>
+        </div>
+
+        <!-- Activity 3 -->
+        <div class="activity-card">
+            <div class="certificate-card">
+                <img src="images/event.png"
+                    alt="Certificate of Appreciation for Podcast Santai Memandai">
+            </div>
+
+            <div class="activity-content">
+                <span class="activity-category event">
+                    Event Management
+                </span>
+
+                <h3>Podcast Santai Memandai</h3>
+
+                <p class="activity-date">
+                    12 October 2026
+                </p>
+
+                <p>
+                    Technical Team; recognized for outstanding
+                    technical execution and dedication in ensuring
+                    the smooth delivery of the online podcast.
+                </p>
+            </div>
+        </div>
+
+        <!-- Activity 4 -->
+        <div class="activity-card">
+            <div class="certificate-card">
+                <img src="images/dev.jpeg"
+                    alt="Darul Ehsan Volunteer Club">
+            </div>
+
+            <div class="activity-content">
+                <span class="activity-category volunteer">
+                    Extracurricular / Volunteer Club
+                </span>
+
+                <h3>Darul Ehsan Volunteer (DE Volunteer)</h3>
+
+                <p class="activity-date">
+                    22 December 2026
+                </p>
+
+                <p>
+                    New member; interested in community
+                    service and volunteering.
+                </p>
+            </div>
+        </div>
+
     </div>
-     <figure>
-        <img src="images/briskwalk.jpg"
-             alt="Brisk Walk Menuju Ramadan 2026"
-             width="300">
-
-        <figcaption>
-            Group photo during the AI x Semiconductor Program.
-        </figcaption>
-    </figure>
 </section>
+
 
     <footer>
         <p>&copy; 2026 Hannan Nur Dynna. All Rights Reserved.</p>
